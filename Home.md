@@ -1,1 +1,1 @@
-Welcome to the qality.js wiki!
+## Welcome to the qality.js wiki!
